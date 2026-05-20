@@ -1,6 +1,6 @@
-# MNITC Website Clone
+# MNTC Website Clone
 
-A frontend clone of the MNITC website built to practice HTML and CSS layout design.
+A frontend clone of the MNTC website built to practice HTML and CSS layout design.
 
 ## Features
 - Responsive layout
